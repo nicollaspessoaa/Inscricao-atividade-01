@@ -1,0 +1,8 @@
+com\example\web\LoginServlet.class
+com\example\web\RegisterServlet.class
+com\example\db\DB.class
+com\example\web\LogoutServlet.class
+com\example\db\UserDAO.class
+com\example\web\MeServlet.class
+com\example\model\User.class
+com\example\web\Json.class

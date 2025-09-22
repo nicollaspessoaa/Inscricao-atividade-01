@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Página de Login</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="bg-shape"></div>
+    <div class="card">
+      <div class="top-link">
+        <a href="register.html" class="link">Criar uma conta</a>
+      </div>
+      <h1>Faça o seu login<br/><span class="accent"></span></h1>
+      <form id="loginForm">
+        <label>Nome de usuário*</label>
+        <input name="username" required placeholder="Seu usuário"/>
+        <label>Sua senha*</label>
+        <input name="password" type="password" required placeholder="Sua senha"/>
+        <button class="btn" type="submit">ENTRAR</button>
+      </form>
+      <div id="loginMsg" class=""></div>
+      <div class="footer">Esqueceu sua senha? <a class="link" href="#" onclick="alert('Recuperação não implementada');return false;">Clique aqui!</a></div>
+    </div>
+  </div>
+  <script src="js/login.js"></script>
+</body>
+</html>

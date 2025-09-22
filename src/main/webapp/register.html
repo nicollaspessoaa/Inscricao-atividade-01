@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="bg-shape"></div>
+    <div class="card">
+      <div class="top-link">
+        <a href="index.html" class="link">Já tem conta? Entre</a>
+      </div>
+      <h1>Crie sua conta<br/><span class="accent"></span></h1>
+      <form id="registerForm">
+        <div class="row">
+          <div>
+            <label>Nome*</label>
+            <input name="firstName" required placeholder="Seu nome"/>
+          </div>
+          <div>
+            <label>Sobrenome*</label>
+            <input name="lastName" required placeholder="Seu sobrenome"/>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label>Email*</label>
+            <input name="email" required type="email" placeholder="voce@email.com"/>
+          </div>
+          <div>
+            <label>Nome de usuário (login)*</label>
+            <input name="username" required placeholder="usuario"/>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label>Senha*</label>
+            <input name="password" required type="password" placeholder="Crie uma senha segura"/>
+          </div>
+          <div>
+            <label>Cargo*</label>
+            <input name="role" required placeholder="Ex.: Desenvolvedor(a)"/>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label>Data de nascimento*</label>
+            <input name="birthDate" required type="date"/>
+          </div>
+          <div>
+            <label>País/Região*</label>
+            <select name="country" required>
+              <option value="">Selecione...</option>
+              <option>Brasil</option>
+              <option>Portugal</option>
+              <option>Angola</option>
+              <option>Moçambique</option>
+              <option>Cabo Verde</option>
+              <option>Outro</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn" type="submit">CADASTRAR</button>
+      </form>
+      <div id="registerMsg"></div>
+    </div>
+  </div>
+  <script src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+        <action>
+            <actionName>run</actionName>
+            <preAction>build-with-dependencies</preAction>
+            <packagings>
+                <packaging>war</packaging>
+                <packaging>ear</packaging>
+                <packaging>ejb</packaging>
+            </packagings>
+            <goals>
+                <goal>jetty:run</goal>
+            </goals>
+            <properties>
+                
+                <DB_URL>jdbc:postgresql://localhost:5432/appdb</DB_URL>
+                <DB_USER>postgres</DB_USER>
+                <DB_PASS>admin</DB_PASS>
+                <jpda.listen>maven</jpda.listen>
+            </properties>
+        </action>
+    </actions>
